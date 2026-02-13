@@ -1,0 +1,19 @@
+server:
+  port: 8084
+
+spring:
+  redis:
+    host: localhost
+    port: 6379
+    timeout: 2000
+
+logging:
+  level:
+    root: INFO
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
